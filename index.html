@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Quiz-App</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <main class="card">
+            <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+            <h1>Quiz-App</h1>
+
+            <section id="quiz">
+
+                <div class="meta">
+                    <span id="progressText"></span>
+                    <span id="timer"></span>
+                    <span id="score"></span>
+                </div>
+
+                <div class="bar"><div id="barFill"></div></div>
+
+                <h2 id="question"></h2>
+
+                <div id="options"></div>
+
+                <button id="next" class="primary hidden">Next</button>
+
+            </section>
+
+            <section id="result" class="hidden">
+                <p class="big" id="finalScore"></p>
+                <p id="message"></p>
+                <button id="restart" class="primary">Play Again</button>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
